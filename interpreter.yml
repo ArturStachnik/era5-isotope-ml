@@ -1,0 +1,21 @@
+name: sw_europe_stachnik
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - xarray
+  - netcdf4
+  - matplotlib
+  - cartopy
+  - shapely
+  - pyproj
+  - joblib
+  - cdsapi
+  - adjusttext
+  - pip
+  - pip:
+      - tqdm
